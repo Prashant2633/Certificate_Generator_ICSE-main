@@ -1,5 +1,4 @@
-@author Arryaman Mishra (https://github.com/arryaman08)
-        Ansuman Sahu    (https://github.com/Ans264)
+@author Prashant Sharma (@https://github.com/Prashant2633)
 
 This project is based on the implementation of CISCE(Council for the Indian School Certificate Examinations) marking assessment formulae (2019-20), devised by statisticians, for deriving the marks of pending board papers which were cancelled in view of COVID-19 and calculates the final percentage of marks scored by a candidate of 2019-20 ICSE batch.
 
